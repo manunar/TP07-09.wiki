@@ -25,65 +25,32 @@ Le fichier de test `TestFraction.py` est disponible [ici](https://github.com/man
 
 ---
 
-# Rapport de Couverture
+| Méthode                      | Paramètres                          | Valeur de retour                                        |
+|------------------------------|-------------------------------------|---------------------------------------------------------|
+| test_initialization_valid     | Fraction(1, 2)                      | numerator == 1, denominator == 2                        |
+| test_initialization_zero_denominator | Fraction(1, 0)                   | ValueError exception                                    |
+| test_addition                 | Fraction(1, 2), Fraction(1, 3)      | numerator == 5, denominator == 6                        |
+| test_subtraction              | Fraction(5, 6), Fraction(1, 6)      | numerator == 2, denominator == 3                        |
+| test_multiplication           | Fraction(2, 3), Fraction(4, 5)      | numerator == 8, denominator == 15                       |
+| test_division                 | Fraction(3, 4), Fraction(2, 5)      | numerator == 15, denominator == 8                       |
+| test_equality                 | Fraction(2, 3), Fraction(4, 6)      | True (fractions should be equal)                        |
+| test_invalid_addition         | Fraction(1, 2), "string"            | TypeError exception                                     |
+| test_as_mixed_number         | Fraction(7, 3)                      | "2 1/3"                                                 |
+| test_is_zero                  | Fraction(0, 5)                      | True (fraction is zero)                                 |
+| test_is_integer               | Fraction(10, 2)                     | True (fraction is an integer)                           |
+| test_is_proper                | Fraction(1, 3)                      | True (fraction is proper)                               |
+| test_is_unit                  | Fraction(1, 1)                      | True (fraction is a unit)                               |
+| test_is_adjacent_to           | Fraction(2, 3), Fraction(3, 4)      | True (adjacent fractions)                               |
+| test_comparisons              | Fraction(1, 2), Fraction(2, 3)      | True for 1/2 < 2/3, True for 2/3 > 1/2, True for equality|
+| test_gcd_valid                | Fraction(24, 36)                    | gcd == 12                                               |
+| test_gcd_invalid              | Fraction(24, 36), "string"          | TypeError exception                                     |
+| test_string_representation    | Fraction(5, 2), Fraction(3, 1)      | "5/2", "3"                                              |
+| test_mixed_number_representation | Fraction(7, 3), Fraction(5, 2)    | "2 1/3", "2 1/2"                                        |
+| test_edge_case_integer_zero   | Fraction(0, 1)                      | True (fraction is zero)                                 |
+| test_edge_case_negative_fraction | Fraction(-2, 3)                   | "-2/3"                                                  |
+| test_edge_case_negative_integer | Fraction(-2, 1)                    | "-2"                                                    |
 
-Le rapport de couverture montre les parties du code de la classe `Fraction` qui sont couvertes par les tests. Cela permet de vérifier que toutes les fonctionnalités importantes ont été testées et que le code est bien couvert par des tests unitaires.
 
-## Lien vers le rapport de couverture
-Le rapport de couverture peut être consulté [ici](https://github.com/manunar/TP07-09/blob/master/coverage_report.txt)  
-
-
----
-
-{| class="wikitable"
-|+ Test Coverage for Fraction Class Methods
-|-
-! Méthode !! Paramètre !! Valeur de retour
-|-
-| test_initialization_valid || Fraction(1, 2) || numerator == 1, denominator == 2
-|-
-| test_initialization_zero_denominator || Fraction(1, 0) || ValueError exception
-|-
-| test_addition || Fraction(1, 2), Fraction(1, 3) || numerator == 5, denominator == 6
-|-
-| test_subtraction || Fraction(5, 6), Fraction(1, 6) || numerator == 2, denominator == 3
-|-
-| test_multiplication || Fraction(2, 3), Fraction(4, 5) || numerator == 8, denominator == 15
-|-
-| test_division || Fraction(3, 4), Fraction(2, 5) || numerator == 15, denominator == 8
-|-
-| test_equality || Fraction(2, 3), Fraction(4, 6) || True (fractions should be equal)
-|-
-| test_invalid_addition || Fraction(1, 2), "string" || TypeError exception
-|-
-| test_as_mixed_number || Fraction(7, 3) || "2 1/3"
-|-
-| test_is_zero || Fraction(0, 5) || True (fraction is zero)
-|-
-| test_is_integer || Fraction(10, 2) || True (fraction is an integer)
-|-
-| test_is_proper || Fraction(1, 3) || True (fraction is proper)
-|-
-| test_is_unit || Fraction(1, 1) || True (fraction is a unit)
-|-
-| test_is_adjacent_to || Fraction(2, 3), Fraction(3, 4) || True (adjacent fractions)
-|-
-| test_comparisons || Fraction(1, 2), Fraction(2, 3) || True for 1/2 < 2/3, True for 2/3 > 1/2, True for equality
-|-
-| test_gcd_valid || Fraction(24, 36) || gcd == 12
-|-
-| test_gcd_invalid || Fraction(24, 36), "string" || TypeError exception
-|-
-| test_string_representation || Fraction(5, 2), Fraction(3, 1) || "5/2", "3"
-|-
-| test_mixed_number_representation || Fraction(7, 3), Fraction(5, 2) || "2 1/3", "2 1/2"
-|-
-| test_edge_case_integer_zero || Fraction(0, 1) || True (fraction is zero)
-|-
-| test_edge_case_negative_fraction || Fraction(-2, 3) || "-2/3"
-|-
-| test_edge_case_negative_integer || Fraction(-2, 1) || "-2"
-|}
 
 
 
