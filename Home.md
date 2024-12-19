@@ -22,8 +22,19 @@ Le fichier de test `TestFraction.py` utilise la bibliothèque `unittest` pour te
 ## Lien vers le fichier de test
 Le fichier de test `TestFraction.py` est disponible [ici](https://github.com/manunar/TP07-09/blob/master/test_fraction.py)  
 
+# Rapport de Couverture
+
+Le rapport de couverture montre les parties du code de la classe `Fraction` qui sont couvertes par les tests. Cela permet de vérifier que toutes les fonctionnalités importantes ont été testées et que le code est bien couvert par des tests unitaires.
+La couverture de tests est élevée, avec 89% de lignes couvertes par les tests. Cela indique que la plupart des fonctionnalités de la classe sont bien testées, mais il reste une petite portion de code non couverte.
+
+## Lien vers le rapport de couverture
+Le rapport de couverture peut être consulté [ici](https://github.com/manunar/TP07-09/blob/master/coverage_report.txt)
+
+
 
 ---
+
+## Tableau avec les valeurs des tests
 
 | Méthode                      | Paramètres                          | Valeur de retour                                        |
 |------------------------------|-------------------------------------|---------------------------------------------------------|
